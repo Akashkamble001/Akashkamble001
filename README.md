@@ -1,6 +1,5 @@
 
-# Hi there 👋 I'm [Your Name]
-
+# Hi there 👋 I'm Akash Kamble
 🚀 Aspiring **Java Full Stack Developer** | Passionate about building scalable and user-friendly applications
 
 ---
