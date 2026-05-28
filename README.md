@@ -1,63 +1,61 @@
 
-# Hi there 👋 I'm Akash Kamble
-🚀 Aspiring **Java Full Stack Developer** | Passionate about building scalable and user-friendly applications
+# Akash Kamble
+
+Java Full Stack Developer
+Focused on building scalable and impactful applications.
 
 ---
 
-## 👨‍💻 About Me
+## About Me 💻
 
-- 🌱 Currently learning **Java Full Stack Development**
-- 💻 Strong interest in **backend development** and system design
-- 🔧 Exploring modern web technologies and best coding practices
-- 🎯 Goal: Become a professional Full Stack Developer and contribute to impactful projects
-
----
-
-## 🛠️ Tech Stack
-
-### Backend
-- Java  
-- Spring / Spring Boot (learning)
-- Hibernate / JPA (learning)
-
-### Frontend
-- HTML5  
-- CSS3  
-- JavaScript  
-- React (learning)
-
-### Database
-- MySQL  
-- PostgreSQL (basics)
-
-### Tools & Platforms
-- Git & GitHub  
-- Maven  
-- IntelliJ IDEA / VS Code  
-- Postman
+* Currently learning and improving in Full Stack Development
+* Interested in Backend Development and System Design
+* Building projects using Java, Spring Boot, React, and MySQL
+* Passionate about clean UI, performance, and problem solving
+* Working towards building my own brand — AKX
 
 ---
 
-## 📚 What I'm Currently Working On
+## Tech Stack
 
-- 🔹 Building mini projects using **Java & Spring Boot**
-- 🔹 Strengthening **DSA and problem-solving skills**
-- 🔹 Learning **REST APIs** and full stack application flow
+**Languages**
+Java • JavaScript • SQL • HTML • CSS
 
----
-
-## 📌 Projects
-
-> Check out my repositories to see what I'm building and learning 🚀  
-I believe in **learning by doing** and improving step by step.
+**Frameworks & Tools**
+Spring Boot • React • Git • GitHub • MySQL • IntelliJ • VS Code
 
 ---
 
-## 🤝 Let's Connect
+📌 Featured Project
 
-- 💼 LinkedIn: [www.linkedin.com/in/akash-kamble-928015377]
-- 📧 Email: [akashpoppat123@gmail.com]
+### Online Quiz Application
+
+A full-stack platform where trainers can create and schedule tests, students can join using batch codes, and results are generated instantly.
+
+📌**Features**
+
+* Role-based authentication
+* Test scheduling system
+* Instant result generation
+* Admin management panel
+* Responsive user interface
+
+📊**Tech Used**
+Java • Spring Boot • React • MySQL
 
 ---
 
-⭐️ *Feel free to explore my repositories and drop a star if you like my work!*
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akashkamble001\&show_icons=true\&theme=transparent)
+
+---
+
+🌐 Connect With Me
+💼 LinkedIn: 
+📧 Email:akashpoppat123@gmail.com
+
+---
+
+“Code. Discipline. Vision.”
+
