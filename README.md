@@ -8,7 +8,7 @@ Focused on building scalable and impactful applications.
 
 ## About Me 💻
 
-* Currently learning and improving in Full Stack Development
+* A Java Full Stack Developmer
 * Interested in Backend Development and System Design
 * Building projects using Java, Spring Boot, React, and MySQL
 * Passionate about clean UI, performance, and problem solving
@@ -22,7 +22,7 @@ Focused on building scalable and impactful applications.
 Java • JavaScript • SQL • HTML • CSS
 
 **Frameworks & Tools**
-Spring Boot • React • Git • GitHub • MySQL • IntelliJ • VS Code
+Spring Boot • React • Git • GitHub • MySQL  • VS Code
 
 ---
 
