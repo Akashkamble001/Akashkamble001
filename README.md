@@ -52,7 +52,7 @@ Java • Spring Boot • React • MySQL
 ---
 
 🌐 Connect With Me
-💼 LinkedIn: 
+💼 LinkedIn: https://www.linkedin.com/in/akash-kamble-928015377?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 📧 Email:akashpoppat123@gmail.com
 
 ---
